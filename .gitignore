@@ -1,0 +1,14 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
+native-host/bin/
+native-host/obj/
+native-host/publish/

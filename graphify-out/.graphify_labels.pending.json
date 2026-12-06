@@ -1,0 +1,10 @@
+{
+  "1": "records.ts",
+  "2": "player/index.tsx",
+  "4": "libraryService.ts",
+  "5": "Logger",
+  "7": "whereVideoId",
+  "21": "@playwright/test",
+  "22": "chromeSecretStore",
+  "23": "@vitejs/plugin-react"
+}
